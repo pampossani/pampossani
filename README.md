@@ -24,6 +24,6 @@ Olá! Eu sou a Pâmela e esse é meu perfil no GitHub! Aqui você vai encontrar 
   
   </div>
 
-- 🌱 Atualmente, fazendo o curso de Desenvolvimento Web Completo pela Udemy
+- 🌱 Atualmente, montando alguns projetos para uso no trabalho e nos projetos a parte.
 - 👩‍💻 Iniciei esse GitHub devido ao Projeto #ElasNaTech, voltado para programação e desenvolvimento em Tecnologia para mulheres.
 - 😄 Pronouns: ela/dela 👩
