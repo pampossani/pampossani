@@ -27,3 +27,4 @@ Olá! Eu sou a Pâmela e esse é meu perfil no GitHub! Aqui você vai encontrar 
 - 🌱 Atualmente, montando alguns projetos para uso no trabalho, em casa e até na igreja.
 - 👩‍💻 Iniciei esse GitHub devido ao Projeto #ElasNaTech, voltado para programação e desenvolvimento em Tecnologia para mulheres.
 - 😄 Pronouns: ela/dela 👩
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pampossani&layout=compact&theme=tokyonight)
